@@ -1,7 +1,7 @@
 [project]
 name = "hrms"
 authors = [
-    { name = "Frappe Technologies Pvt Ltd", email = "developers@frappe.io" },
+    { name = "Trivion Technologies Pvt Ltd", email = "info@trivion.com" },
 ]
 description = "Open Source HR & Payroll Software"
 requires-python = ">=3.10"
@@ -63,7 +63,7 @@ section-order = [
 
 
 [project.urls]
-Homepage = "https://frappe.io/hr"
+Homepage = "https://trivion.com"
 Repository = "https://github.com/frappe/hrms.git"
 Documentation = "https://docs.frappe.io/hr"
 "Bug Reports" = "https://github.com/frappe/hrms/issues"

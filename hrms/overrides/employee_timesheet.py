@@ -1,4 +1,4 @@
-# Copyright (c) 2022, Frappe Technologies Pvt. Ltd. and Contributors
+# Copyright (c) 2022, vioHR and Contributors
 # License: GNU General Public License v3. See license.txt
 
 from frappe.utils.data import flt

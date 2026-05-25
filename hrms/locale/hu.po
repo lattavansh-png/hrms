@@ -1,10 +1,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: frappe\n"
-"Report-Msgid-Bugs-To: contact@frappe.io\n"
+"Report-Msgid-Bugs-To: info@trivion.com\n"
 "POT-Creation-Date: 2026-05-17 10:03+0000\n"
 "PO-Revision-Date: 2026-05-18 11:19\n"
-"Last-Translator: contact@frappe.io\n"
+"Last-Translator: info@trivion.com\n"
 "Language-Team: Hungarian\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -4340,7 +4340,7 @@ msgstr ""
 
 #. Label of a Desktop Icon
 #: frontend/src/components/BaseLayout.vue:9 hrms/desktop_icon/frappe_hr.json
-msgid "Frappe HR"
+msgid "vioHR"
 msgstr ""
 
 #. Label of the from_amount (Currency) field in DocType 'Taxable Salary Slab'
@@ -5185,7 +5185,7 @@ msgstr ""
 
 #: frontend/src/components/InstallPrompt.vue:5
 #: frontend/src/components/InstallPrompt.vue:28
-msgid "Install Frappe HR"
+msgid "Install vioHR"
 msgstr ""
 
 #: hrms/hr/doctype/leave_application/leave_application.py:482
@@ -6370,7 +6370,7 @@ msgid "Login Failed"
 msgstr ""
 
 #: frontend/src/views/Login.vue:8
-msgid "Login to Frappe HR"
+msgid "Login to vioHR"
 msgstr ""
 
 #: frontend/src/components/CheckInPanel.vue:129

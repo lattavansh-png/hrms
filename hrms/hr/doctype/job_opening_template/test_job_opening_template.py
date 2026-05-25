@@ -1,4 +1,4 @@
-# Copyright (c) 2025, Frappe Technologies Pvt. Ltd. and Contributors
+# Copyright (c) 2025, vioHR and Contributors
 # See license.txt
 
 # import frappe
