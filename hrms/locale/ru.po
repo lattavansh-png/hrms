@@ -5214,7 +5214,7 @@ msgstr "Установить"
 #: frontend/src/components/InstallPrompt.vue:5
 #: frontend/src/components/InstallPrompt.vue:28
 msgid "Install vioHR"
-msgstr "Установить Frappe HR"
+msgstr "Установить vioHR"
 
 #: hrms/hr/doctype/leave_application/leave_application.py:482
 msgid "Insufficient Balance"
